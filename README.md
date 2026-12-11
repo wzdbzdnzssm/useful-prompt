@@ -6,7 +6,7 @@ Useful English and Chinese AI prompts from [Skill2Web](https://reset.skill2web.c
 
 [Browse the complete online prompt library: search, choose a language and copy](https://reset.skill2web.com/en/prompts/?utm_source=github&utm_medium=referral&utm_campaign=useful_prompt&utm_content=readme_en)
 
-51 bilingual entries: 33 copyable full-text prompts and 18 source references. Third-party texts retain their own licenses; references omit texts whose reuse permission has not been established.
+38 bilingual entries: 24 copyable full-text prompts and 14 source references. Third-party texts retain their own licenses; references omit texts whose reuse permission has not been established.
 
 ## How to use
 
@@ -85,23 +85,10 @@ Tool and model names are context from the site entries, not cross-model compatib
 | [Audit AGENTS and Skills](prompts/audit-agent-instructions.md) | Find agent instructions that cause unnecessary pauses, confirmations, or incomplete work. | Full text |
 | [Safe computer storage cleanup for Windows and macOS](prompts/computer-storage-cleanup.md) | Investigate disk usage and review cleanup candidates before confirmed moves to the Recycle Bin or Trash. | Full text |
 | [Fix AI Slop in Codex UI Copy: Remove Excess UI Verbosity and Developer Notes](prompts/657285a6-21b3-4f4e-bc5b-2d14346a7122.md) | Inspect user-facing content across the whole project, confirm related issues in groups, and clean redundant copy and developer notes at their source. | Full text |
-| [Create a Team Project Charter](prompts/36bb19a1-8565-4f0a-b52e-70cbbe998237.md) | Guide a team discussion about project goals, responsibilities, and working norms, then summarize the team's actual agreements in a usable charter. | Full text |
-| [Guide a Learner to Connect Two Concepts](prompts/6e39a7ce-fbef-401f-be95-23e77024ee6f.md) | Use a one-question-at-a-time dialogue to help a learner discover connections between two concepts and recap their reasoning. | Full text |
-| [Show Understanding Through Explanation and Application](prompts/3ae3762e-4e4d-4b8f-8465-d8331271a552.md) | Demonstrate understanding of a teacher-selected topic by explaining it, applying it in a chosen scenario, and learning from feedback. | Full text |
 | [Practice Teaching a Topic](prompts/f1ec89d3-34f4-4062-b839-21ef8abc5dec.md) | Practice explaining a topic by teaching a novice role-play partner, then reflect on how to check a learner’s understanding. | Full text |
-| [Identify Sponsors in a Transcript](prompts/ccd4f640-3567-49d0-b2f7-6a01a4b93863.md) | Identify official sponsors supported by a supplied transcript or text, distinguishing sponsorship from ordinary mentions. | Full text |
-| [Review a Renewal Contract and Prepare to Negotiate](prompts/d076c9fc-92ae-415d-a1ea-d757c383de18.md) | Compare an existing agreement with a renewal proposal and prepare evidence-based negotiation priorities, fallback positions, and verification needs. | Reference |
-| [Analyze Campaigns and Plan Next Steps](prompts/4ca6a11e-c5a5-48d6-8e77-7945c97feb2f.md) | Compare campaign, channel, and segment performance using supplied data and business goals, then recommend measurable next-period actions. | Reference |
-| [Co-create a Learning Case](prompts/a623513b-2d02-476f-887a-ed18d19148dd.md) | Guide a learner through creating, revising, and reflecting on a peer-workable case about a topic they have studied. | Full text |
-| [Analyze a Scenario to Practice a Concept](prompts/58ea1701-131a-43ad-9c5e-ae3c10bcf34c.md) | Guide a learner to assess a fictional scenario using their own understanding of a concept, without giving away the analysis. | Full text |
 | [Extract Key Ideas and Advice from Text](prompts/e986384c-eec7-43e2-9d0c-02f423963f1a.md) | Synthesize user-provided text into a concise, evidence-grounded summary, distinguishing what the source says from interpretation. | Full text |
 | [Extract Practical Project Rules](prompts/f93a6358-03a0-4456-9f94-ec7882971991.md) | Turn project or team material into evidence-based, actionable rules that can be checked in practice. | Full text |
-| [Screen an NDA Against Your Standards](prompts/6e914b98-264c-4dd2-94f7-49e20f46c193.md) | Screen a non-disclosure agreement against the user’s playbook, identify exceptions and uncertainties, and state what human review is needed. | Reference |
-| [Prepare for Your Calendar Day](prompts/486a7a0a-ed03-4fb2-9886-010215959dc5.md) | Use a specified day’s events and available related messages or materials to surface meeting context, preparation needs, and logistics gaps, while clearly noting uncertainty. | Reference |
-| [Practice Goal Setting Through Role-Play](prompts/8ff943b1-2ee9-4f1f-8439-1718d8760113.md) | Guide a learner in helping a fictional character clarify goals, set priorities, and address obstacles, then give feedback based on the learner’s actual responses. | Full text |
 | [Prioritize Tasks by Urgency and Importance](prompts/0ab4991a-4f85-4ebb-bc4d-bb0ec71ff2d5.md) | Classify a task list using real deadlines and user goals, then suggest practical next actions and near-term focus. | Full text |
-| [Review a Discord Server Structure](prompts/dd194ba6-c94a-447a-8deb-a7fb46e1c2f7.md) | Find organization, discoverability, redundancy, and permission concerns in supplied server details, then recommend practical improvements in priority order. | Full text |
-| [Write a Clear, Original Essay](prompts/f0acf640-3120-474e-8456-09f81241a7e0.md) | Create a publish-ready essay from a supplied topic or material while preserving facts and avoiding invented claims or imitation of a specific writer’s distinctive style. | Full text |
 
 ## Browse online
 
